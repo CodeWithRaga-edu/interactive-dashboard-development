@@ -1,0 +1,11 @@
+Month,Region,Sales,Profit,Orders
+January,Hyderabad,50000,12000,200
+January,Bangalore,70000,18000,250
+February,Hyderabad,55000,13000,210
+February,Bangalore,72000,19000,260
+March,Hyderabad,60000,15000,230
+March,Bangalore,75000,20000,280
+April,Hyderabad,65000,16000,240
+April,Bangalore,78000,22000,300
+May,Hyderabad,70000,18000,260
+May,Bangalore,80000,24000,320
